@@ -1,0 +1,12 @@
+# Laufzeit-Abhaengigkeiten
+# ------------------------
+# Der Rechner selbst nutzt ausschliesslich die Python-Standardbibliothek
+# (tkinter, decimal). Es sind also keine zusaetzlichen Pakete fuer die
+# Ausfuehrung von diode_dc_ac_widerstand.py noetig.
+
+# Optional: Build einer Windows-EXE aus dem Skript
+pyinstaller>=6.0
+
+# Optional: Reproduzierbares Erzeugen des Schaltbildes unter docs/
+schemdraw>=0.19
+matplotlib>=3.7
